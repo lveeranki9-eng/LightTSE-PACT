@@ -38,8 +38,7 @@ AUDIO_DIR   = f"{DRIVE_ROOT}/audio_samples_v4"
 CKPT_BEST   = f"{CKPT_DIR}/best_model.pt"
 CKPT_LATEST = f"{CKPT_DIR}/latest_checkpoint.pt"
 
-os.makedirs(CKPT_DIR,  exist_ok=True)
-os.makedirs(AUDIO_DIR, exist_ok=True)
+
 
 SR            = 16000
 CHUNK_SECS    = 3.0
