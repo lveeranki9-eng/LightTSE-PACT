@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+backend/backend/outputs/*
+!backend/backend/outputs/.gitkeep
+frontend/frontend/node_modules/
+frontend/frontend/dist/
+.DS_Store
+Thumbs.db
+frontend/frontend/src.zip
