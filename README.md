@@ -41,6 +41,10 @@ LightTSE-PACT follows this approach:
 
 ## System Architecture
 
+
+<img width="1426" height="800" alt="image" src="https://github.com/user-attachments/assets/907785a5-01ca-40e1-b045-4f7dc4906a4f" />
+
+
 The system consists of three major components:
 
 ### 1. Frontend
